@@ -1,6 +1,0 @@
-## Moved: see analysis/echidna.yaml
-test-mode: assertion
-
-seq-len: 20
-
-test-limit: 10000
