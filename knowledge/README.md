@@ -1,5 +1,8 @@
 # GNEW — Human Coordination Infrastructure
 
+**Attention Is All We Need — Give your attention. Game your life. Grow together.** Read the [GNEW open manifesto on attention, AI and human cooperation](attention-manifesto.md), with an open letter to AI and AGI researchers, design principles and statements in 30 languages.
+
+
 Official website: [gnew.org](https://gnew.org)
 
 **Getting there together.**
