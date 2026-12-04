@@ -1,3 +1,3 @@
-# GNEW Demo V4
+# GNEW Demo V5
 
-Standalone synthetic role-playing demo, explicitly published for public testing. Alias only; local browser data. No real credentials, remote AI service, private repository code or real-world transactions. Browser AI is optional. This is a separate publication branch, not the application source branch.
+Public standalone fictional demo. Four permanent entry points: Chat, Map, Wallet, Mail. See plugins/README.md for boundaries and licenses. No production or real money services.
