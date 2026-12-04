@@ -1,4 +1,7 @@
 # GNEW Monorepo — Core Chain & Contracts (N1) 
+
+**GNEW — Getting there together.** For the current human-coordination project vision and illustrative use cases, see [Public GNEW knowledge in 30 languages](knowledge/README.md) and its [machine-readable data](knowledge/gnew.json). Official website: [gnew.org](https://gnew.org). This documentation describes design intent, not confirmed operational availability of this historical chain/contracts repository.
+
 ## Objetivo 
 Monorepo base con **Foundry + Hardhat** (dual), **pnpm workspaces**, 
 **SDK TS**, CI/CD y estándares de estilo. Incluye emisión y gestión 
