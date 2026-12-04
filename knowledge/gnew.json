@@ -503,5 +503,31 @@
       "safety and dignity"
     ],
     "qualification": "Service is voluntary; individual interests are bounded by others' rights, safety and law. Proposed outcomes are not demonstrated results."
+  },
+  "welcome_experience": {
+    "title": "Getting There Together",
+    "promise": "You choose where. We help you get there. Together.",
+    "questions": [
+      "Where do you dream of going?",
+      "What are your three wishes?",
+      "Who do you want to become?",
+      "Where do you see yourself in five years?",
+      "What would you build with the right people?"
+    ],
+    "status": "interactive_prototype_no_live_ai_or_backend",
+    "prototype_languages": [
+      "es",
+      "en",
+      "pt"
+    ],
+    "documentation": "https://github.com/gnew1/GNEW3/tree/main/knowledge/welcome",
+    "proposed_gift": [
+      "personal route",
+      "voluntary cooperation",
+      "portable evidence and history",
+      "control over sharing"
+    ],
+    "technology_visibility": "secondary but accessible; actual guarantees and material limitations must be disclosed",
+    "qualification": "No live matching, security guarantees, economic rights or outcomes are demonstrated by the prototype."
   }
 }
