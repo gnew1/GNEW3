@@ -1,5 +1,8 @@
 # GNEW — Attention Is All We Need
 
+**From Human Being to Human Becoming.** [Individual-centered intelligence, mutual opportunity and the freedom to grow](human-becoming.md) — a companion declaration on AI serving individuals and voluntary human cooperation.
+
+
 **Give your attention. Game your life. Grow together.**  
 **Give your attention to transform your life.**  
 **GNEW — Getting there together.**  
