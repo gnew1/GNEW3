@@ -1,5 +1,8 @@
 # GNEW Monorepo — Core Chain & Contracts (N1) 
 
+**Getting There Together — Where do you dream of going?** [Human-first welcome experience and interactive prototype](knowledge/welcome/README.md). You choose where. We help you get there. Together.
+
+
 **From Human Being to Human Becoming.** [Individual-centered intelligence, mutual opportunity and the freedom to grow](knowledge/human-becoming.md) — a companion declaration on AI serving individuals and voluntary human cooperation.
 
 
