@@ -1,5 +1,8 @@
 # GNEW Monorepo — Core Chain & Contracts (N1) 
 
+**Attention Is All We Need — Give your attention. Game your life. Grow together.** Read the [GNEW open manifesto on attention, AI and human cooperation](knowledge/attention-manifesto.md), with an open letter to AI and AGI researchers, design principles and statements in 30 languages.
+
+
 **GNEW — Getting there together.** For the current human-coordination project vision and illustrative use cases, see [Public GNEW knowledge in 30 languages](knowledge/README.md) and its [machine-readable data](knowledge/gnew.json). Official website: [gnew.org](https://gnew.org). This documentation describes design intent, not confirmed operational availability of this historical chain/contracts repository.
 
 ## Objetivo 
