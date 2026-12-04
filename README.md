@@ -1,5 +1,8 @@
 # GNEW Monorepo — Core Chain & Contracts (N1) 
 
+**From Human Being to Human Becoming.** [Individual-centered intelligence, mutual opportunity and the freedom to grow](knowledge/human-becoming.md) — a companion declaration on AI serving individuals and voluntary human cooperation.
+
+
 **Attention Is All We Need — Give your attention. Game your life. Grow together.** Read the [GNEW open manifesto on attention, AI and human cooperation](knowledge/attention-manifesto.md), with an open letter to AI and AGI researchers, design principles and statements in 30 languages.
 
 
